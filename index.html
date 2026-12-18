@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2eee5" />
+    <meta name="description" content="Ucapan ulang tahun dan hadiah kecil untuk Alika." />
+    <title>Selamat Ulang Tahun, Alika!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
+    <script defer src="./src/content.js?v=6"></script>
+    <script defer src="./src/pages.js?v=6"></script>
+    <script defer src="./src/app.js?v=6"></script>
+    <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+  </head>
+  <body>
+    <div id="app" aria-live="polite"></div>
+    <audio id="site-audio" preload="auto" loop></audio>
+    <button id="opening-music-button" class="opening-music-button" type="button" aria-label="Jeda musik pembuka"><span data-opening-icon>♫</span><small data-opening-label>Musik hidup</small></button>
+    <div class="music-popup" data-music-popup role="dialog" aria-modal="true" aria-labelledby="music-popup-title">
+      <div class="music-popup-backdrop" data-close-music-popup></div>
+      <div class="music-popup-card">
+        <span class="music-popup-mark" aria-hidden="true">A<br>✳</span>
+        <p class="eyebrow">MUSIK PEMBUKA</p>
+        <h2 id="music-popup-title">Ada lagu untukmu</h2>
+        <p>Tekan tombol di bawah untuk memulai lagu pembuka dan membuka ucapan ini.</p>
+        <button class="button button-coral music-popup-play" type="button" data-play-opening>Mulai dengan musik <span>▶</span></button>
+        <button class="music-popup-close" type="button" data-close-music-popup>Tanpa musik</button>
+      </div>
+    </div>
+  </body>
+</html>
